@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using Amazon.CDK;
 using Amazon.CDK.AWS.CloudFront;
 using Amazon.CDK.AWS.Cognito;
@@ -152,7 +152,7 @@ public class CoreStack : Stack
         {
             OnCreate = new AwsSdkCall
             {
-                Service = "CognitoIdentityServiceProvider",
+                Service = "CognitoIdentityProvider",
                 Action = "adminCreateUser",
                 Parameters = new Dictionary<string, string>
                 {
@@ -165,7 +165,7 @@ public class CoreStack : Stack
             },
             OnDelete = new AwsSdkCall
             {
-                Service = "CognitoIdentityServiceProvider",
+                Service = "CognitoIdentityProvider",
                 Action = "adminDeleteUser",
                 Parameters = new Dictionary<string, string>
                 {
